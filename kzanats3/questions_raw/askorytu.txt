@@ -1,0 +1,538 @@
+<question>1. Жұтқыншақтың қай бөлігі хоаналар арқылы мұрын қуысымен байланысады?
+<variant>Көмей-жұтқыншақ
+<variant>Ауыз-жұтқыншақ
+<variant>Ауыз кіреберісі
+<variant>Көмей кіреберісі
+<variant>Мұрын-жұтқыншақ
+
+<question>2. Өңеш жұтқыншақтың жалғасы ретінде қай омыртқа деңгейінде басталады?
+<variant>Th1
+<variant>C5
+<variant>Th2
+<variant>C4
+<variant>C6
+
+<question>3. Өңеш көкеттің өңеш тесігі арқылы қай омыртқа деңгейінде өтеді?
+<variant>Th12
+<variant>Th11
+<variant>Th6
+<variant>Th8
+<variant>Th10
+
+<question>4. Бауыр қақпасының артқы шекарасын қандай құрылым түзеді?
+<variant>Орақ тәрізді байлам
+<variant>Дөңгелек байлам
+<variant>Өт қабының шұңқыры
+<variant>Шаршы үлес
+<variant>Құйрықты үлес
+
+<question>5. Жалпы өт өзегі қалай түзіледі?
+<variant>Оң және сол жақ бауыр өзектерінің қосылуынан
+<variant>Жалпы бауыр өзегі мен өт қабы өзегінің қосылуынан
+<variant>Өт қабы өзегінің жалғасы ретінде
+<variant>Оң жақ бауыр және өт қабы өзектерінің қосылуынан
+<variant>Сол және оң жақ бауыр өзектерінің өт қабы өзегімен қосылуынан
+
+<question>6. Өт қабының шырышты қабығын қандай эпителий түрі астарлайды?
+<variant>Көпқатарлы кірпікшелі эпителий
+<variant>Бірқабатты жалпақ эпителий
+<variant>Ауыспалы эпителий
+<variant>Бірқабатты цилиндр тәрізді эпителий
+<variant>Көпқабатты жалпақ эпителий
+
+<question>7. Тілдің оң және сол бөліктерін қандай анатомиялық құрылым бөліп тұрады?
+<variant>Шекаралық жүлге
+<variant>Тіласты қатпары
+<variant>Тілдің ортаңғы жүлгесі
+<variant>Тіл бадамшасы
+<variant>Терминальды жүлге
+
+<question>8. Тілдің қай бұлшықеті төменгі жақ сүйегінің иек қылқанынан басталады?
+<variant>Жоғарғы бойлық бұлшықет
+<variant>Таңдай-тіл бұлшықеті
+<variant>Иек-тіл бұлшықеті
+<variant>Тіласты-тіл бұлшықеті
+<variant>Біз-тіл бұлшықеті
+
+<question>9. Құрсақ қуысының жоғарғы қабатын төменгі қабатынан бөлетің қандай анатомиялық құрылым?
+<variant>Mesocolon sigmoideum
+<variant>Mesenterium intestini tenuis
+<variant>Colon transversum et mesocolon transversum
+<variant>Omentum majus
+<variant>Bursa omentalis
+
+<question>10. Бауыр мен асқазанның кіші иіні арасында қандай анатомиялық құрылым орналасқан?
+<variant>ligamentum gastrocolicum
+<variant>ligamentum hepatogastricum
+<variant>ligamentum hepatoduodenale
+<variant>ligamentum gastrophrenicum
+<variant>ligamentum gastrosplenicum
+
+<question>11. Шарбылық қапшықтың артқы қабырғасын қандай құрылым түзеді?
+<variant>Ұйқыбез және асқазанның артында орналасқан мүшелер
+<variant>Көлденең жиек ішек
+<variant>Асқазанның алдыңғы беті
+<variant>Асқазанның артқы беті
+<variant>Ұйқыбезді және құрсақ қуысының артқы қабырғасын жабатын париеталды ішастар
+
+<question>12. Бауыр мен оң бүйректің арасында ішастардың қандай қалтасы орналасады?
+<variant>Recessus subhepaticus dexter
+<variant>Canalis lateralis sinister
+<variant>Recessus subphrenicus sinister
+<variant>Recessus subphrenicus dexter
+<variant>Excavatio rectouterina
+
+<question>13. Ер адамда қуық пен тік ішектің арасында ішастардың қандай ұңғыл орналасады?
+<variant>Excavatio vesicouterina
+<variant>Excavatio prevesicalis
+<variant>Ligamentum vesicorectale
+<variant>Excavatio rectovesicalis
+<variant>Excavatio rectouterina
+
+<question>14. Әйел адам тік тұрған кезде ішастардың қандай ұңғылы терең болып табылады?
+<variant>Excavatio vesicouterina
+<variant>Recessus intersigmoideus
+<variant>Excavatio rectouterina
+<variant>Excavatio rectovesicalis
+<variant>Recessus hepatorenalis
+
+<question>15. Жоғарлаған жуан ішектің латералды жағында қандай өзек тұрады?
+<variant>Sinus mesentericus sinister
+<variant>Canalis lateralis dexter
+<variant>Canalis lateralis sinister
+<variant>Recessus hepatorenalis
+<variant>Canalis medianus
+
+<question>16. Сол жақ бүйір өзекті, медиалды жағынан қандай құрылым шектейді?
+<variant>Colon descendens
+<variant>Colon ascendens
+<variant>Colon sigmoideum
+<variant>Colon transversum
+<variant>Intestinum tenue
+
+<question>17. Шарбылық тесікті жоғары жағынан қандай анатомиялық құрылым шектейді?
+<variant>Pars superior duodeni
+<variant>Facies visceralis hepatis
+<variant>Lobus caudatus hepatis
+<variant>Ligamentum hepatoduodenale
+<variant>Vena cava inferior
+
+<question>18. Бауырдың оң үлесі мен көкет арасында қандай ойыс орналасқан?
+<variant>Recessus subphrenicus dexter
+<variant>Recessus subphrenicus sinister
+<variant>Bursa omentalis
+<variant>Vestibulum bursae omentalis
+<variant>Recessus hepatorenalis
+
+<question>19. Шарбы қапшығының негізгі бөлімінің алдыңғы қабырғасын қандай құрылым түзеді?
+<variant>Pancreas
+<variant>Colon transversum
+<variant>Facies posterior ventriculi et omentum minus
+<variant>Paries posterior cavitatis abdominalis
+<variant>Vena cava inferior
+
+<question>20. Ішперденің бауырдан асқазанның кіші иініне өтуі нәтижесінде қандай байлам түзіледі?
+<variant>Ligamentum hepatoduodenale
+<variant>Ligamentum gastrocolicum
+<variant>Ligamentum gastrosplenicum
+<variant>Ligamentum hepatogastricum
+<variant>Ligamentum falciforme hepatis
+
+<question>21. Кіші шарбыны қандай екі байлам түзеді?
+<variant>Орақ тәрізді және тәждік байламдар
+<variant>Бауыр-асқазан және бауыр-он екі елі ішек байламдары
+<variant>Асқазан-жиек ішек және асқазан-көкбауыр байламдары
+<variant>Көкбауыр-бүйрек және асқазан-көкбауыр байламдары
+<variant>Бауыр-бүйрек және көкет-жиек ішек байламдары
+
+<question>22. Асқазанның үлкен иінін көлденең жиек ішекпен қандай байлам байланыстырады?
+<variant>Ligamentum gastrosplenicum
+<variant>Ligamentum hepatogastricum
+<variant>Ligamentum hepatoduodenale
+<variant>Ligamentum splenorenale
+<variant>Ligamentum gastrocolicum
+
+<question>23. Көкбауырды асқазанның үлкен иінімен қандай байлам байланыстырады?
+<variant>Ligamentum gastrocolicum
+<variant>Ligamentum phrenicocolicum
+<variant>Ligamentum gastrosplenicum
+<variant>Ligamentum hepatorenale
+<variant>Ligamentum splenorenale
+
+<question>24. Кіші шарбының төменгі шекарасын қандай құрылым түзеді?
+<variant>Көлденең жиек ішек
+<variant>Көкбауыр байламдары
+<variant>Асқазанның кіші иіні және он екі елі ішектің жоғарғы бөлігі
+<variant>Асқазанның үлкен иіні
+<variant>Ащы және мықын ішектің шажырқайы
+
+<question>25. Шықшыт сілекей безінің шығару өзегі ауыз кіреберісіне ашылар алдында қандай бұлшықет арқылы өтеді
+<variant>Медиальды қанаттәрізді бұлшықет
+<variant>Самай бұлшықеті
+<variant>Ұрт бұлшықеті
+<variant>Шайнау бұлшықеті
+<variant>Ауыздың дөңгелек бұлшықеті
+
+<question>26. Шықшыт сілекей безінің өзегі әдетте жоғарғы жақтың қай тістің деңгейінде ашылады?
+<variant>Орталық күрек тістің деңгейінде
+<variant>Екінші үлкен азу тістің деңгейінде
+<variant>Бірінші үлкен азу тістің деңгейінде
+<variant>Үшінші үлкен азу тістің деңгейінде
+<variant>Екінші кіші азу тістің деңгейінде
+
+<question>27. Жұтқыншақ бас сүйек негізінің қай деңгейінде басталады?
+<variant>Бас сүйек негізінен, шүйде сүйегінің жұтқыншақ төмпешігі аймағында
+<variant>Сына тәрізді қойнау деңгейінде
+<variant>Сыртқы шүйде төмпешігі деңгейінде
+<variant>Үлкен шүйде тесігі деңгейінде
+<variant>Мойындырық тесігі деңгейінде
+
+<question>28. Жұтқыншақ қандай анатомиялық бағдар деңгейінде өңешке өтеді?
+<variant>Қалқанша шеміршектің жоғарғы жиегі деңгейінде
+<variant>Сақина тәрізді шеміршектің жоғарғы жиегі деңгейінде
+<variant>Сақина тәрізді шеміршектің төменгі жиегі деңгейінде
+<variant>C4 омыртқасы деңгейінде
+<variant>Тіласты сүйегінің төменгі жиегі деңгейінде
+
+<question>29. Он екі елі ішектің үлкен бүртігі әдетте он екі елі ішектің қай бөлігіне ашылады?
+<variant>Төмендеген бөлігіне
+<variant>Жоғарылаған бөлігіне
+<variant>Жоғарғы иіліміне
+<variant>Жоғарғы бөлігіне
+<variant>Көлденең бөлігіне
+
+<question>30. Шарбылық тесікті алдынан шектейтін анатомиялық құрылымды көрсетіңіз?
+<variant>Vena cava inferior
+<variant>Ductus choledochus
+<variant>Pars superior duodeni
+<variant>Lobus caudatus hepatis
+<variant>Ligamentum hepatoduodenale
+
+<question>31. Шарбылық қапшыққа өтетін кіреберіс қандай анатомиялық құрылым болып табылады?
+<variant>Spatium subhepaticum
+<variant>Flexura duodenojejunalis
+<variant>Canalis inguinalis
+<variant>Foramen omentale
+<variant>Foramen caecum mesenterii
+
+<question>32. Өт қабының шырышты қабығының құрылысына қандай ерекшелік тән?
+<variant>Асқазанға тән бездердің болуы
+<variant>Шырышты қабықтың айқын бойлық қатпарлары
+<variant>Лимфоидты фолликулдардың көп болуы
+<variant>Көпқабатты жалпақ мүйізденген эпителийдің болуы
+<variant>Көптеген ішек бүрлерінің болуы
+
+<question>33. Тұрақты тістердің ішінде қай тістің түбірі әдетте ең ұзын болып келеді?
+<variant>Жоғарғы екінші үлкен азу тіс
+<variant>Төменгі бірінші кіші азу тіс
+<variant>Жоғарғы сүйір тіс
+<variant>Жоғарғы орталық күрек тіс
+<variant>Төменгі бірінші үлкен азу тіс
+
+<question>34. Тіс түбірінің цементін альвеолалық сүйекпен қандай құрылым байланыстырады?
+<variant>Эмаль
+<variant>Периодонт
+<variant>Сүйекқап
+<variant>Тіс ұлпасы
+<variant>Дентин
+
+<question>35. Таңдай-тіл және таңдай-жұтқыншақ доғаларының арасында қандай анатомиялық құрылым орналасады?
+<variant>Көмей бадамшасы
+<variant>Тіл бадамшасы
+<variant>Жұтқыншақ бадамшасы
+<variant>Таңдай бадамшасы
+<variant>Түтік бадамшасы
+
+<question>36. Мұрын-жұтқыншақтың ауыз-жұтқыншаққа өтетін аймағында орналасып, аңқаның жоғарғы шекарасын түзетін құрылым қандай?
+<variant>Жұмсақ таңдай
+<variant>Көмей қақпашығы
+<variant>Қалқанша шеміршек
+<variant>Таңдай бадамшасы
+<variant>Тіл түбірі
+
+<question>37. Көмей-жұтқыншақ аймағында ожау тәрізді және қалқанша-көмей қақпашығы шеміршектерінің арасында қандай ойыс орналасады?
+<variant>Ауыз қалтасы
+<variant>Тіласты шұңқыры
+<variant>Алмұрт тәрізді қалта
+<variant>Жұтқыншақ шұңқыры
+<variant>Мұрын жолы
+
+<question>38. Жұтқыншақтың жоғарғы тарылтқыш бұлшықетіне қандай бөлігі жатады?
+<variant>Жоғарғы тарылтқыштың қанат-жұтқыншақ бөлігі
+<variant>Қалқанша-жұтқыншақ бұлшықеті
+<variant>Тіласты-жұтқыншақ бұлшықеті
+<variant>Таңдай-жұтқыншақ бұлшықеті
+<variant>Біз-жұтқыншақ бұлшықеті
+
+<question>39. Өңештің кеуде бөлігінің сыртқы анатомиялық тарылуын қандай құрылым түзеді?
+<variant>Оң жақ негізгі бронх
+<variant>Сол жақ негізгі бронх
+<variant>Қолқа доғасы
+<variant>Жоғарғы қуыс вена
+<variant>Сол жақ жүрекше
+
+<question>40. Бауырдың көкеттік бетіндегі оң және сол анатомиялық үлестерін қандай байлам бөліп тұрады?
+<variant>Тәждік байлам
+<variant>Бауыр-асқазан байламы
+<variant>Үшбұрышты байлам
+<variant>Орақ тәрізді байлам
+<variant>Бауыр-он екі елі ішек байламы
+
+<question>41. Ересек адамда бауырдың дөңгелек байламының саңылауы арқылы қандай құрылым өтеді?
+<variant>Веналық өзек
+<variant>Кіндік венасы
+<variant>Меншікті бауыр артериясы
+<variant>Бауырдың дөңгелек байламы
+<variant>Қақпа венасы
+
+<question>42. Қандай тістің бір түбірі және жоғарғы жағында екі төмпешікті шайнау беті болады?
+<variant>Жоғарғы екінші кіші азу тіс
+<variant>Жоғарғы орталық күрек тіс
+<variant>Жоғарғы бірінші кіші азу тіс
+<variant>Жоғарғы сүйір тіс
+<variant>Жоғарғы бірінші үлкен азу тіс
+
+<question>43. Шарбы қапшығын, асқазан алды қапшығына байланыстыратын анатомиялық құрылым?
+<variant>Ligamentum hepatogastricum
+<variant>Ligamentum gastrocolicum
+<variant>Foramen omentale
+<variant>Mesocolon transversum
+<variant>Ligamentum splenorenale
+
+<question>44. Үлкен шарбының қай бөлігі асқазанның үлкен иінімен тікелей байланысады?
+<variant>Ligamentum hepatogastricum
+<variant>Ligamentum splenorenale
+<variant>Ligamentum hepatoduodenale
+<variant>Ligamentum gastrophrenicum
+<variant>Ligamentum gastrocolicum
+
+<question>45. Шарбы қапшығының құрамында асқазан-жиек ішек байламы мен құрсақ қуысының артқы қабырғасының арасында қандай құрылым орналасады?
+<variant>Cavitas bursae omentalis
+<variant>Canalis lateralis dexter
+<variant>Recessus subphrenicus sinister
+<variant>Vestibulum bursae omentalis
+<variant>Recessus hepatorenalis
+
+<question>46. Бауырдың сол жақ үлесі мен көкет арасында ішперденің қандай қалтасы орналасады?
+<variant>Spatium subphrenicum dextrum
+<variant>Spatium subphrenicum sinistrum
+<variant>Recessus hepatorenalis
+<variant>Vestibulum bursae omentalis
+<variant>Excavatio rectouterina
+
+<question>47. Кіші шарбы аймағында шарбы қапшығы мен құрсақ қуысының үлкен қуысы арасындағы шекара болып қандай құрылым табылады?
+<variant>Ligamentum gastrosplenicum
+<variant>Omentum minus
+<variant>Mesocolon transversum
+<variant>Ligamentum gastrocolicum
+<variant>Mesenterium
+
+<question>48. Ішперденің ортаңғы кіндік қатпарын қандай құрылым түзеді?
+<variant>Vasa epigastrica inferiora
+<variant>Vestigium ductus omphaloenterici
+<variant>Ligamentum umbilicale mediale
+<variant>Ligamentum umbilicale medianum
+<variant>Ligamentum teres hepatis
+
+<question>49. Ішперденің медиальды кіндік қатпарлары қандай құрылымдардан түзіледі?
+<variant>Vasa epigastrica inferiora
+<variant>Ligamenta umbilicalia medialia
+<variant>Ligamentum teres hepatis
+<variant>Ligamentum umbilicale medianum
+<variant>Vestigium ductus omphaloenterici
+
+<question>50. Латеральды кіндік қатпарының астында қандай құрылым орналасады?
+<variant>Ligamentum umbilicale medianum
+<variant>Ligamentum vesicale superius
+<variant>Ligamentum umbilicale mediale
+<variant>Ligamentum teres hepatis
+<variant>Vasa epigastrica inferiora
+
+<question>51. Ортаңғы және медиальды кіндік қатпарларының арасында қандай ойыстар орналасады?
+<variant>Fossae femorales
+<variant>Fossae supravesicales
+<variant>Fossae rectales
+<variant>Recessus subhepatici
+<variant>Fossae inguinales laterales
+
+<question>52. Көкбауырды сол жақ бүйрек аймағындағы құрсақ қуысының артқы қабырғасымен қандай байлам байланыстырады?
+<variant>Ligamentum gastrocolicum
+<variant>Ligamentum gastrosplenicum
+<variant>Ligamentum hepatorenale
+<variant>Ligamentum splenorenale
+<variant>Ligamentum phrenicocolicum
+
+<question>53. Бауырды алдыңғы құрсақ қабырғасымен және көкетпен байланыстыратын ішперде дупликатурасы болып табылатын байлам қалай аталады?
+<variant>Ligamentum hepatoduodenale
+<variant>Ligamentum falciforme hepatis
+<variant>Ligamentum coronarium hepatis
+<variant>Ligamentum teres hepatis
+<variant>Ligamentum hepatogastricum
+
+<question>54. Бауырдың орақ тәрізді байламының бос жиегінде қандай құрылым орналасады?
+<variant>Ductus choledochus
+<variant>Vena cava inferior
+<variant>Vena portae hepatis
+<variant>Vena hepatica
+<variant>Ligamentum teres hepatis
+
+<question>55. Аш ішек пен мықын ішекті құрсақ қуысының артқы қабырғасына қандай шажырқай бекітеді?
+<variant>Асқазанның шажырқайы
+<variant>Сигма тәрізді жиек ішектің шажырқайы
+<variant>Ащы және мықын ішектің шажырқайы
+<variant>Соқыр ішектің шажырқайы
+<variant>Көлденең жиек ішектің шажырқайы
+
+<question>56. Ащы және мықын ішек шажырқайының түбірі қай жерде орналасады?
+<variant>Асқазаннан көлденең жиек ішекке дейін
+<variant>Жиек ішектің сол жақ иілімінен оң жақ иіліміне дейін
+<variant>Бауырдан кіші жамбасқа дейін
+<variant>Оң жақ қабырғаасты аймағынан сол жақ мықын аймағына дейін
+<variant>Он екі елі ішек-аш ішек иілімінен оң жақ мықын шұңқырына дейін
+
+<question>57. Көлденең жиек ішекті құрсақ қуысының артқы қабырғасына қандай шажырқай бекітеді?
+<variant>Mesenterium
+<variant>Mesocolon transversum
+<variant>Mesocaecum
+<variant>Mesocolon sigmoideum
+<variant>Mesorectum
+
+<question>58. Ішперденің құрсақ қуысының артқы қабырғасынан сигма тәрізді жиек ішекке өтуі нәтижесінде қандай құрылым түзіледі?
+<variant>Кіші шарбы
+<variant>Сигма тәрізді жиек ішектің шажырқайы
+<variant>Көлденең жиек ішектің шажырқайы
+<variant>Ащы және мықын ішектің шажырқайы
+<variant>Орақ тәрізді байлам
+
+<question>59. Шажырқай деңгейінде париетальды ішперденің висцеральды ішпердеге ауысатын жері қалай аталады?
+<variant>Шажырқай қойнауы
+<variant>Бос жиегі
+<variant>Шажырқай жиегі
+<variant>Шажырқай түбірі
+<variant>Шарбы тесігі
+
+<question>60. Өрлеме жиек ішекпен құрсақ қуысының бүйір қабырғасының арасында қандай құрылым орналасады?
+<variant>Сол жақ шажырқай қойнауы
+<variant>Оң жақ шажырқай қойнауы
+<variant>Шарбы қапшығы
+<variant>Сол жақ бүйірлік өзегі
+<variant>Оң жақ бүйірлік өзегі
+
+<question>61. Ащы және мықын ішектің шажырқайлық жапырақшаларының арасында қандай құрылым орналасады?
+<variant>Ішперде арты кеңістігі
+<variant>Майлы тін, қан тамырлары, жүйкелер және лимфа құрылымдары бар дәнекер тінді кеңістік
+<variant>Шарбы қапшығы
+<variant>Ішперде қуысы
+<variant>Бауыр-бүйрек ойысы
+
+<question>62. Шықшыт сілекей безі қай анатомиялық аймақта орналасады?
+<variant>Шықшыт-шайнау аймағында
+<variant>Иекасты үшбұрышында
+<variant>Төменгі жақасты үшбұрышында
+<variant>Тіласты аймағында
+<variant>Мойынның алдыңғы бөлігінде
+
+<question>63. Төменгі жақасты сілекей безінің терең бөлігінің медиальды жағында қандай анатомиялық құрылым орналасады?
+<variant>Жақ-тіласты бұлшықеті
+<variant>Шайнау бұлшықеті
+<variant>Медиальды қанаттәрізді бұлшықет
+<variant>Қосқарыншалы бұлшықеттің құрсақшасы
+<variant>Ұрт бұлшықеті
+
+<question>64. Төменгі жақасты сілекей безінің шығару өзегі қандай анатомиялық құрылымға ашылады?
+<variant>Тіласты бүртігіне
+<variant>Тіласты қатпарына
+<variant>Таңдай бадамшасының аймағына
+<variant>Тілдің артқы бөлігіне
+<variant>Екінші үлкен азу тістің қарсысындағы ауыз кіреберісіне
+
+<question>65. Ауыз қуысы түбінің шырышты қабығындағы тіласты қатпарының астында тікелей орналасатын ірі сілекей безі қайсысы?
+<variant>Тіласты сілекей безі
+<variant>Төменгі жақасты сілекей безі
+<variant>Ұрт сілекей безі
+<variant>Құлақмаңы сілекей безі
+<variant>Таңдай сілекей безі
+
+<question>66. Тіласты сілекей безі, шықшыт сілекей безімен салыстырғанда қандай ерекшелікке ие?
+<variant>Оның өзегі жоғарғы екінші үлкен азу тістің деңгейінде ашылады
+<variant>Төменгі жақ тармағының артында орналасады
+<variant>Негізінен шырышты секрет бөлетін соңғы бөлімдері бар
+<variant>Тек серозды секрет бөлетін соңғы бөлімдері бар
+<variant>Құлақмаңы шандырлы қапшығында орналасады
+
+<question>67. Бауырдың артқы бетіндегі төменгі қуыс вена жүлгесінде қандай құрылым орналасады?
+<variant>Жалпы өт өзегі
+<variant>Өт қабының өзегі
+<variant>Қақпа венасы
+<variant>Бауыр артериясы
+<variant>Төменгі қуыс вена
+
+<question>68. Бауыр-он екі елі ішек байламының құрамымен қандай құрылымдар өтеді?
+<variant>Жалпы бауыр өзегі, төменгі қуыс вена, бауыр веналары
+<variant>Қақпа венасы, меншікті бауыр артериясы, жалпы өт өзегі
+<variant>Бауыр веналары, төменгі қуыс вена, лимфа тамырлары
+<variant>Төменгі қуыс вена, бауыр веналары, қақпа венасы
+<variant>Қақпа венасы, көкбауыр артериясы, жалпы өт өзегі
+
+<question>69. Бауырдың висцералды бетіндегі оң және шаршы үлестерінің арасында қандай анатомиялық құрылым орналасады?
+<variant>Дөңгелек байламның саңылауы
+<variant>Веналық байламның саңылауы
+<variant>Бауыр қақпасы
+<variant>Төменгі қуыс венаның жүлгесі
+<variant>Өт қабының шұңқыры
+
+<question>70. Өт қабының шұңқыры мен дөңгелек байлам саңылауының арасында бауырдың қай үлесі орналасады?
+<variant>Сол үлесі
+<variant>Оң үлесі
+<variant>Құйрықты үлесі
+<variant>Шаршы үлесі
+<variant>Артқы үлесі
+
+<question>71. Туғаннан кейін ұрықтың веналық өзегінің анатомиялық жалғасы болып қандай құрылым табылады?
+<variant>Бауырдың орақ тәрізді байламы
+<variant>Бауырдың веналық байламы
+<variant>Бауыр-он екі елі ішек байламы
+<variant>Бауырдың тәждік байламы
+<variant>Бауырдың дөңгелек байламы
+
+<question>72. Қай сілекей безі ауыз қуысы түбінің шырышты асты негізінде орналасқан және көптеген ұсақ өзектері бар?
+<variant>Ұрт
+<variant>Жақасты
+<variant>Тіласты
+<variant>Таңдай
+<variant>Шықшыт
+
+<question>73. Шарбы тесігінің алдында қандай құрылым орналасады?
+<variant>Бауырдың құйрықты үлесі
+<variant>Бауыр-он екі елі ішек байламы
+<variant>Оң бүйрек
+<variant>Төменгі қуыс вена
+<variant>Он екі елі ішек
+
+<question>74. Өт қабы қандай анатомиялық шұңқырда орналасады?
+<variant>Бауырдың висцералды бетіндегі өт қабының шұңқырында
+<variant>Веналық байламның саңылауында
+<variant>Төменгі қуыс венаның жүлгесінде
+<variant>Бауыр қақпасында
+<variant>Дөңгелек байламның шұңқырында
+
+<question>75. Жалпы бауыр өзегі қандай өзектердің қосылуынан түзіледі?
+<variant>Оң жақ үлестің сегменттік өзектерінің
+<variant>Сол жақ бауыр және өт қабы өзектерінің
+<variant>Өт қабының және жалпы өт өзектерінің
+<variant>Оң және сол жақ бауыр өзектерінің
+<variant>Оң жақ бауыр және өт қабы өзектерінің
+
+<question>76. Жалпы өт өзегі мен ұйқыбездің негізгі өзегі қосылған кезде қандай анатомиялық құрылым түзіледі?
+<variant>Өт қабының ампуласы
+<variant>Бауыр ампуласы
+<variant>Жалпы бауыр ампуласы
+<variant>Үлкен дуоденальды ампула
+<variant>Бауыр-ұйқыбез ампуласы
+
+<question>77. Одди сфинктері қай жерде орналасады?
+<variant>Өт қабы өзегінің қабырғасында
+<variant>Өт қабы мойны аймағында
+<variant>Жалпы бауыр өзегінің қабырғасында
+<variant>Бауыр-ұйқыбез ампуласы мен оның ашылатын тесігі аймағында
+<variant>Бауыр қақпасында

@@ -1,0 +1,545 @@
+<question>1. Мұрын қуысының түзілуіне қатысатын сүйектерді атаңыз?
+<variant>Төбе және маңдай сүйектері
+<variant>Шүйде және самай сүйектері
+<variant>Жоғарғы жақ және тіл асты сүйектері
+<variant>Сына тәрізді және торлы сүйектері
+<variant>Бет және төменгі жақ сүйектері
+
+<question>2. Иіс сезу рецепторлары қайда орналасқан?
+<variant>Төменгі мұрын жолының шырышты қабатында
+<variant>Мұрын-жұтқыншақта
+<variant>Жоғарғы мұрын жолының шырышты қабатында
+<variant>Мұрын қалқаны аймағында
+<variant>Кеңірдекте
+
+<question>3. Кеңірдектің бифуркациясы қай деңгейде орналасқан?
+<variant>II кеуде омыртқасы
+<variant>VI кеуде омыртқасы
+<variant>VI мойын омыртқасы
+<variant>VII мойын омыртқасы
+<variant>IV кеуде омыртқасы
+
+<question>4. Оң өкпеде қанша үлес бар?
+<variant>2
+<variant>1
+<variant>5
+<variant>4
+<variant>3
+
+<question>5. Плевра дегеніміз не? Анатомиялық және функционалдық сипаттама беріңіз:
+<variant>Шеміршекті қабығы
+<variant>Эпителий қабығы
+<variant>Сірлі қабық
+<variant>Дәнекер тінді қапшық
+<variant>Өкпенің бұлшықетті қабығы
+
+<question>6. Плевра жапырақшаларының арасындағы кеңістік қалай аталады?
+<variant>Cavitas pleuralis
+<variant>Arbor bronchialis
+<variant>Pericardium
+<variant>Mediastinum
+<variant>Cavitas thoracis
+
+<question>7. Бронх өкпе түбірінен қандай анатомиялық құрылымдармен бірге енеді?
+<variant>Тек вена тамырларымен
+<variant>Тек жүйкелермен
+<variant>Қан тамырлар және жүйкелермен
+<variant>Тек артерия тамырларымен
+<variant>Тек лимфа тамырларымен
+
+<question>8. Көмейдің артында қай мүше орналасады?
+<variant>Жұтқыншақ
+<variant>Қалқанша безі
+<variant>Кеңірдек
+<variant>Тіласты астындағы бұлшықеттер
+<variant>Өңеш
+
+<question>9. Жұтқыншақ қай омыртқа деңгейінде орналасады?
+<variant>І-VІ мойын
+<variant>V- VІІ мойын
+<variant>І –VІ кеуде
+<variant>ІІІ-ІV мойын
+<variant>ІV- VІ мойына
+
+<question>10. Сыртқы мұрын неден тұрады?
+<variant>Қалқаны, төменгі мұрын жолы
+<variant>Мұрын қалқаны, желбезек
+<variant>Ұшы, қанаттары
+<variant>Торлы сүйектің перпендикулярлы табақшасы, көзжас сүйек
+<variant>Түбірі, арқасы, ұшы, қанаттары
+
+<question>11. Өкпенің қызметттік-құрылымдық бірлігі қалай аталады?
+<variant>Фолликул
+<variant>Капилляр
+<variant>Ацинус
+<variant>Бүртік
+<variant>Нефрон
+
+<question>12. Көкірек қуысының жоғарғы апертурасы қандай анатомиялық құрылымдармен шектелген?
+<variant>X қабырға және VIII қабырғамен
+<variant>I қабырға және төс тұтқасымен
+<variant>IV қабырға және төс тұтқасымен
+<variant>VII қабырға және I қабырғамен
+<variant>VIII қабырға және I қабырғамен
+
+<question>13. Екі табақшадан тұратын және жұтқыншақ алмасын түзетін көмейдің негізгі шеміршегін атаңыз?
+<variant>Көмей қақпашығы
+<variant>Сақина тәрізді
+<variant>Ожау тәрізді
+<variant>Жүзік тәрізді
+<variant>Қалқанша
+
+<question>14. Жапырақ тәрізді пішінді көмей шеміршегі қалай аталады?
+<variant>Cartilago cuneiformis
+<variant>Cartilago epiglottica
+<variant>Cartilago cricoidea
+<variant>Cartilago arytenoidea
+<variant>Cartilago thyroidea
+
+<question>15. Көмейдің қай шеміршектері жұп болып табылады?
+<variant>Cartilago epiglottica et cricoidea
+<variant>Cartilago arytenoidea et corniculatae
+<variant>Cartilago thyroidea et corniculatae
+<variant>Cartilago thyroidea et cricoidea
+<variant>Cartilago arytenoidea et thyroidea
+
+<question>16. Көмейдің қай шеміршектері тақ болып табылады?
+<variant>Cartilago arytenoidea et thyroidea
+<variant>Cartilago thyroidea et cricoidea
+<variant>Cartilago arytenoidea et corniculatae
+<variant>Cartilago thyroidea et corniculatae
+<variant>Cartilago epiglottica et cricoidea
+
+<question>17. Бронх ағашының бастапқы бөлігі не болып табылады?
+<variant>Басты бронхтар
+<variant>Сегменттік бронхтар
+<variant>Бронхиолалар
+<variant>Үлестік бронхтар
+<variant>Альвеолярлық жолдар
+
+<question>18. Бронх ағашының өткізгіш бөлімінің соңғы бөліктері қандай құрылымдар болып табылады?
+<variant>ductus alveolares
+<variant>bronchi segmentales
+<variant>bronchioli respiratorii
+<variant>bronchi lobares
+<variant>bronchioli terminales
+
+<question>19. Оқ жарақатынан кейін науқаста тыныс алу бір жақты бұзылған. Қай құрылым зақымдалған?
+<variant>Іш бұлшықеттері
+<variant>Қалқанша без
+<variant>Плевра және өкпе
+<variant>Бауыр
+<variant>Көкет
+
+<question>20. Мойын жарақатынан кейін науқаста дауыс қарлығуы және тыныс алудың қиындауы байқалады. Қай ағза зақымдалған?
+<variant>Жұтқыншақ
+<variant>Қалқанша без
+<variant>Көмей
+<variant>Өңеш
+<variant>Кеңірдек
+
+<question>21. Оң жақ өкпе қақпасындағы қай анатомиялық құрылым ең жоғары орналасқан?
+<variant>Кеңірдек
+<variant>Веналар
+<variant>Негізгі бронх
+<variant>Кезбе жүйкесі
+<variant>Артерия
+
+<question>22. Дыбыс саңылауы қай құрылымдар аралығында орналасады?
+<variant>Қалқанша және ожау тәрізді шеміршектердің
+<variant>Жүзік және қалқанша шеміршектердің
+<variant>Кіреберіс қатпарларының
+<variant>Дыбыс қатпарларының
+<variant>Ожау және көмейүсті шеміршектерінің
+
+<question>23. Ортаңғы мұрын жолын қанат таңдай шұңқырымен қай құрылым қосады?
+<variant>Үлкен таңдай тесігі
+<variant>Сына таңдай тесігі
+<variant>Қанат тәрізді өзек
+<variant>Үлкен таңдай өзегі
+<variant>Күрек тіс өзегі
+
+<question>24. Төменгі мұрын жолына көз шарасы қай құрылым арқылы қатынасады?
+<variant>Fissura orbitalis inferior
+<variant>Ductus nasolacrimalis
+<variant>Canalis incisivus
+<variant>Fissura orbitalis superior
+<variant>Foramen sphenopalatinum
+
+<question>25. Ересек адамдағы көмейдің скелетотопиясы қай мойын омыртқа деңгейінде орналасқан?
+<variant>ІІ-ІІІ
+<variant>ІV-VІ
+<variant>І -ІІ
+<variant>ІІІ–ІV
+<variant>ІV-V
+
+<question>26. Жоғарғы мұрын жолымен қай қойнау қатынасады?
+<variant>Торлы сүйектің ортаңғы ұяшықтары
+<variant>Маңдай қойнауы
+<variant>Көз-жас каналы
+<variant>Сынатәрізді қойнау
+<variant>Жоғарғы жақ қойнауы
+
+<question>27. Көмейдің тақ шеміршектері қайсы?
+<variant>Сына тәрізді
+<variant>Көмейүсті
+<variant>Мүйізше тәрізді
+<variant>Ожау тәрізді
+<variant>Дән тәрізді
+
+<question>28. Кеңірдектің екі бүйірінде қандай анатомиялық құрылым жанасып жатады?
+<variant>Төс қалқанша бұлшықеті
+<variant>Төс тіласты бұлшықеті
+<variant>Өңеш
+<variant>Тамырлы нерв будасы
+<variant>Жұтқыншақ
+
+<question>29. Мұрын қуысын қанат таңдай шұңқырымен қай тесік қосады?
+<variant>Қанат жоғарғы жақ саңылауы
+<variant>Қанат тәрізді өзек
+<variant>Дөңгелек тесік
+<variant>Сына таңдай тесігі
+<variant>Үлкен таңдай өзегі
+
+<question>30. Альволаның ішкі беті жұқа қабық сурфактантпен қапталған. Дем шығарғанда сурфактанттың қызметі қандай?
+<variant>Альвеолалардың жабыспауын қамтамасыз етеді
+<variant>Дем шығару уақытын қысқартады
+<variant>Өкпедегі газ алмасуды төмендетеді
+<variant>Альвеолалардың жабысуын қамтамасыз етеді
+<variant>Өкпеде СО2 нің жиналуына әкеледі
+
+<question>31. Жаңа туылған нәрестеде болатын мұрын қойнауы қайсы?
+<variant>Торлы сүйектің артқы ұяшықтары
+<variant>Маңдай
+<variant>Жоғарғы жақ
+<variant>Сына тәрізді
+<variant>Торлы сүйектің алдыңғы ұяшықтары
+
+<question>32. Көмей кіреберісін қандай анатомиялық құрылым шектейді?
+<variant>Ожау тәрізді шеміршек
+<variant>Көмейүсті
+<variant>Сына тәрізді шеміршек
+<variant>Мүйізше тәрізді шеміршек
+<variant>Дән тәрізді шеміршек
+
+<question>33. Көмей қарыншасын қандай анатомиялық құрылым шектейді?
+<variant>Қалқанша-көмейүстілік байлам
+<variant>Ожау тәрізді шеміршек
+<variant>Дауыстық қатпар
+<variant>Қалқанша шеміршек
+<variant>Кеңірдек
+
+<question>34. Көмейдің дауыстық саңылауын кеңейтуші бұлшықет қайсы?
+<variant>Musculus cricoarytenoideus lateralis
+<variant>Musculus cricoarytenoideus posterior
+<variant>Musculus cricothyroideus
+<variant>Musculus arytenoidei obliqui
+<variant>Musculus aryepiglotticus
+
+<question>35. Бронхтық ағаштың қай бөлімінің қабырғасында шеміршек БОЛМАЙДЫ?
+<variant>Bronchiolis medialis
+<variant>Bronchiolis lateralis
+<variant>Bronchiolis terminalis
+<variant>Bronchioli segmentalis
+<variant>Bronchiolis lobulus
+
+<question>36. Сол өкпе оң өкпеден немен ерекшеленеді?
+<variant>Жүректік тілігінің болуымен
+<variant>Плевралық қабығының болмауы
+<variant>Үлестерінің саны
+<variant>Ұшының болмауы
+<variant>Үлестерінің саны мен жүректік тілігінің болуымен
+
+<question>37. Жоғары көкірекаралықта қайсы жатады?
+<variant>Айырша без
+<variant>Жоғары өрлемелі аорта
+<variant>Өкпе сабауы
+<variant>Төменгі өрлемелі аорта
+<variant>Жүрек
+
+<question>38. Оң жақ өкпе түбірінің элементтері жоғарыдан төмен бағытта қандай реттілікпен орналасқан?
+<variant>Bronchus, arteria, vena
+<variant>Vena, arteria, bronchus
+<variant>Arteria, bronchus, vena
+<variant>Vena, bronchus, arteria
+<variant>Arteria, vena, bronchus
+
+<question>39. Сол жақ өкпе түбірінің элементтері жоғарыдан төмен бағытта қандай реттілікпен орналасқан?
+<variant>Vena, arteria, bronchus
+<variant>Vena, bronchus, arteria
+<variant>Arteria, bronchus, vena
+<variant>Bronchus, arteria, vena
+<variant>Arteria, vena, bronchus
+
+<question>40. Өкпе қақпасы қай бетінде орналасқан?
+<variant>Медиалды бетінде
+<variant>Көкеттік бетінде
+<variant>Қабырғалық бетінде
+<variant>Негізінде
+<variant>Ұшында
+
+<question>41. Өкпе қақпасы арқылы өтетін анатомиялық құрылымдардың жиынтығы қалай аталады?
+<variant>Hilum pulmonis
+<variant>Radix pulmonis
+<variant>Lobus pulmonis
+<variant>Segmentum pulmonis
+<variant>Radix bronchialis
+
+<question>42. Көкірекаралық дегеніміз не?
+<variant>Оң және сол өкпе арасында орналасқан қуыс
+<variant>Оң және сол плевра қапшықтарының арасында орналасқан қуыс
+<variant>Диафрагма мен кеуде қуысының төменгі апертурасы арасында орналасқан қуыс
+<variant>Оң және сол плевра қапшықтарының арасында орналасқан мүшелер кешені
+<variant>Диафрагма мен кеуде қуысының төменгі апертурасы арасында орналасқан мүшелер кешені
+
+<question>43. Қабырғалық плевраның көкеттік плевраға өтуі кезінде түзілетін ең терең плевралық қойнау қалай аталады?
+<variant>Recessus vertebromediastinalis
+<variant>Recessus costodiaphragmaticus
+<variant>Recessus phrenicomediastinalis
+<variant>Cupula pleurae
+<variant>Recessus costomediastinalis
+
+<question>44. Жоғарғы көкірекаралықтың төменгі шекарасы қай деңгейде проекцияланады?
+<variant>IV – VI кеуде омыртқалары
+<variant>II – III кеуде омыртқалары
+<variant>IV – V кеуде омыртқалары
+<variant>III – IV кеуде омыртқалары
+<variant>V – VI кеуде омыртқалары
+
+<question>45. Дауыс байламы қайда бекінеді?
+<variant>қалқанша шеміршектің ішкі беті
+<variant>ожау тәрізді шеміршектің бұлшықеттік өсіндісі
+<variant>жүзіктәрізді шеміршек доғасының төменгі жиегі
+<variant>жүзіктәрізді шеміршек доғасының жоғарғы жиегі
+<variant>сына тәрізді шеміршегі
+
+<question>46. Musculus cricoarytenoideus lateralis қайда бекінеді?
+<variant>сына тәрізді шеміршегі
+<variant>қалқанша шеміршектің ішкі беті
+<variant>жүзіктәрізді шеміршек доғасының төменгі жиегі
+<variant>жүзіктәрізді шеміршек доғасының жоғарғы жиегі
+<variant>ожау тәрізді шеміршектің бұлшықеттік өсіндісі
+
+<question>47. Musculus cricoarytenoideus posterior қайдан басталады?
+<variant>сына тәрізді шеміршек
+<variant>ожау тәрізді шеміршектің бұлшықеттік өсіндісі
+<variant>қалқанша шеміршектің ішкі беті
+<variant>жүзіктәрізді шеміршектің артқы беті
+<variant>мүйізтәрізді шеміршек
+
+<question>48. Linea axilaris posterior бойынша оң жақ өкпенің төменгі шекарасы қай деңгейге сәйкес келеді?
+<variant>Costa VII
+<variant>Costa VIII
+<variant>Costa XI
+<variant>Costa IX
+<variant>Costa X
+
+<question>49. Қай бұлшықет белгіленген?
+<variant>Musculus arytenoideus transversus
+<variant>Musculus arytenoidei obliqui
+<variant>Musculus cricothyroideus
+<variant>Musculus aryepiglotticus
+<variant>Musculus cricoarytenoideus posterior
+
+<question>50. Суретте көмейдің қай бұлшықеті белгіленген?
+<variant>Musculus arytenoideus transversus
+<variant>Musculus aryepiglotticus
+<variant>Musculus arytenoidei obliqui
+<variant>Musculus cricothyroideus
+<variant>Musculus cricoarytenoideus posterior
+
+<question>51. Көрсетілген анатомиялық құрылымды (көмей бұлшықетін) анықтаңыз?
+<variant>Musculus aryepiglotticus
+<variant>Musculus cricoarytenoideus posterior
+<variant>Musculus arytenoideus transversus
+<variant>Musculus arytenoidei obliqui
+<variant>Musculus cricothyroideus
+
+<question>52. Қандай анатомиялық құрылым белгіленген?
+<variant>Ожау тәрізді шеміршектің негізі
+<variant>Жүзік тәрізді шеміршектің табақшасы
+<variant>Қалқанша шеміршектің жоғарғы мүйіздері
+<variant>Ожау тәрізді шеміршектің ұшы
+<variant>Жүзік тәрізді шеміршектің доғасы
+
+<question>53. Көмейдің қандай анатомиялық құрылымы белгіленген?
+<variant>Жапырақшасы
+<variant>Мүйізшелі төмпешік
+<variant>Көмей шығыңқысы
+<variant>Сына тәрізді төмпешік
+<variant>Қиғаш сызық
+
+<question>54. Суретте (сызбада) көмейдің қай шеміршектері көрсетілген?
+<variant>Көмейүсті, дән тәрізді, жүзік тәрізді
+<variant>Көмейүсті, сына тәрізді, жүзік тәрізді
+<variant>Қалқанша, ожау тәрізді, жүзік тәрізді
+<variant>Көмейүсті, мүйізше тәрізді, жүзік тәрізді
+<variant>Көмейүсті, ожау тәрізді, жүзік тәрізді
+
+<question>55. Көмейдің қандай шеміршектері белгіленген?
+<variant>Көмейүсті, жүзік тәрізді
+<variant>Қалқанша, ожау тәрізді
+<variant>Мүйізше тәрізді, қалқанша
+<variant>Көмейүсті, мүйізше тәрізді
+<variant>Қалқанша, жүзік тәрізді
+
+<question>56. Қандай анатомиялық құрылым белгіленген?
+<variant>Ventriculus laringis
+<variant>Vestibulum laringis
+<variant>Plica vocalis
+<variant>Cavitas infraglottica
+<variant>Membrana thyrohyoidea
+
+<question>57. Суретте қандай анатомиялық құрылым белгіленген?
+<variant>Vestibulum laringis
+<variant>Ventriculus laringis
+<variant>Plica vocalis
+<variant>Cavitas infraglottica
+<variant>Membrana thyrohyoidea
+
+<question>58. Көмейдің қай байламы белгіленген?
+<variant>Ligamentum thyrohyoideum medianum
+<variant>Ligamentum cricothyroideum medianum
+<variant>Ligamentum cricotracheale
+<variant>Ligamentum anularia
+<variant>Ligamentum vocale
+
+<question>59. Суретте көрсетілген көмейдің байламы қалай аталады?
+<variant>Ligamentum cricotracheale
+<variant>Ligamentum thyrohyoideum medianum
+<variant>Ligamentum vocale
+<variant>Ligamentum cricothyroideum medianum
+<variant>Ligamentum anularia
+
+<question>60. Суретте көмейдің қай байламы көрсетілгенін анықтаңыз:
+<variant>Ligamentum vocale
+<variant>Ligamentum thyrohyoideum medianum
+<variant>Ligamentum cricothyroideum medianum
+<variant>Ligamentum cricotracheale
+<variant>Ligamentum anularia
+
+<question>61. Оң жақ өкпенің қай сегменті белгіленген?
+<variant>Segmentum mediale
+<variant>Segmentum laterale
+<variant>Segmentum basale anterius
+<variant>Segmentum basale mediale
+<variant>Segmentum basale laterale
+
+<question>62. Суретте оң жақ өкпенің қай сегменті көрсетілген?
+<variant>Segmentum basale mediale
+<variant>Segmentum mediale
+<variant>Segmentum laterale
+<variant>Segmentum basale laterale
+<variant>Segmentum basale anterius
+
+<question>63. Сол жақ өкпенің қай сегменті белгіленген?
+<variant>Segmentum basale mediale
+<variant>Segmentum lingulare inferius
+<variant>Segmentum basale laterale
+<variant>Segmentum basale posterius
+<variant>Segmentum lingulare superius
+
+<question>64. Суретте сол жақ өкпенің қай сегменті көрсетілген?
+<variant>Segmentum basale laterale
+<variant>Segmentum lingulare superius
+<variant>Segmentum basale mediale
+<variant>Segmentum basale posterius
+<variant>Segmentum lingulare inferius
+
+<question>65. Мұрын маңайындағы қойнаулар қандай қызмет атқарады?
+<variant>Қосымша иіс сезу
+<variant>Қосымша иіс сезу және резонаторлық
+<variant>Қосымша респираторлық және резонаторлық
+<variant>Қосымша респираторлық және иіс сезу, резонаторлық
+<variant>Қосымша респираторлық және қосымша иіс сезу
+
+<question>66. Екіншілік үлестер жиынтығы қандай анатомиялық құрылымды түзеді?
+<variant>Өкпе сегменті
+<variant>Өкпе
+<variant>Бронхиола
+<variant>Ацинус
+<variant>Өкпе үлесі
+
+<question>67. 3 жастағы бала бронхында бөгде заттың болуымен ауруханаға түсті. Бөгде зат қай бронхқа түсуі ықтимал?
+<variant>Оң жақ сегментті бронх
+<variant>Сол жақ негізгі бронх
+<variant>Сол жақ сегментті бронх
+<variant>Үлесшелік бронх
+<variant>Оң жақ негізгі бронх
+
+<question>68. В. есімді 44 жастағы әйел терапевтік бөлімшеге оң жақ плеврит диагнозымен түсті. Тексеру нәтижесінде плевра қуысында сұйықтық анықталды. Қай плевра синусында сұйықтықтың көп шоғырлануы мүмкін?
+<variant>Оң жақ қабырға-көкірекаралық синус
+<variant>Сол жақ ортаңғы қабырға-диафрагмалық синус
+<variant>Сол жақ қабырға-көкірекаралық синус
+<variant>Оң жақ ортаңғы қабырға-диафрагмалық синус
+<variant>Оң жақ қабырға-диафрагмалық синус
+
+<question>69. Науқаста экссудативті плеврит бар. Қандай қойнауда сұйықтық көп жиналуы мүмкін?
+<variant>Қабырға-көкірекаралық қойнау
+<variant>Перикардтың қиғаш қойнауы
+<variant>Қабырға-диафрагмалық қойнау
+<variant>Диафрагмалық-көкірекаралық қойнауы
+<variant>Перикардтың көлденең қойнауы
+
+<question>70. 58 жастағы ер адамды тексеру кезінде плевра қуысында сұйықтық жиналғаны анықталды. Плевра қуысын пункциялау жасалды: науқас отырып, катетер 9-шы қабырға аралығында қолтық асты ортаңғы сызық бойында енгізілді. Қай қуыс дренаждалды және неге?
+<variant>Купол, себебі бауыр жоғары орналасқан
+<variant>Ортаңғы көкірекаралық, себебі оған оңай қол жеткізуге болады
+<variant>Қабырға-көкірекаралық қойнауы, себебі оған қол жеткізу 9-шы қабырға аралығында бұғана ортаңғы сызықтан жасалады
+<variant>Алдыңғы көкірекаралықта, себебі науқас отыр
+<variant>Қабырға-диафрагмалық синус, себебі оған қол жеткізу 9-шы қабырға аралығында қолтық асты ортаңғы сызық бойында жасалады
+
+<question>71. Хирургиялық бөлімге кеуденің оң жақ бөлігінде бұғана ортаңғы сызық бойымен 4-ші қабырғааралығында пышақ жарақаты бар ер адам жеткізілді. Мұндай жарақатта өкпенің қай бөлігі зақымданады және неге?
+<variant>Ортаңғы бөлік, 4-ші қабырға деңгейінде өтеді
+<variant>Төменгі бөлік, өйткені ол 4-ші қабырға деңгейінде орналасқан
+<variant>Алдыңғы сегмент, өйткені ол осы деңгейде ортаңғы бөлікте орналасады
+<variant>Тілше, өйткені ол ортаңғы бөлікте осы деңгейде орналасады
+<variant>Жоғарғы бөлік, өйткені ол 4-ші қабырға деңгейінен жоғары орналасқан
+
+<question>72. Ер адамға арқасынан пышақпен ұрды. Жара сол жақ жауырын сызық бойында өкпенің ұшы мен негізі арасында орналасқан. Қай өкпе бөлігі зақымдануы мүмкін және неге?
+<variant>Ортаңғы бөлік, өйткені жара өкпенің қиғаш саңылауынан жоғары орналасқан
+<variant>жоғарғы үлес, себебі жара өкпенің қисық саңылауынан жоғары орналасқан
+<variant>Төменгі бөлік, өйткені жара қиғаш саңылауынан жоғары орналасқан
+<variant>Төменгі бөлік, өйткені жара горизонтальды саңылауынан жоғары орналасқан
+<variant>Төменгі бөлік, өйткені жара өкпенің қиғаш саңылауынан төмен орналасқан
+
+<question>73. Мұрынның шырышты қабатының қабынуы жоғарғы жақтың қуысының қабынуымен (гайморит) бірге жүреді. Мұрын қуысы мен жоғарғы жақ қуысының байланыс жолдарын көрсетіңіз:
+<variant>үлкен таңдай өзегі арқылы байланысады
+<variant>күректіс өзегі арқылы байланысады
+<variant>қуыс ортаңғы мұрын жолына ашылады
+<variant>қуыс жоғарғы мұрын жолына ашылады
+<variant>қуыс төменгі мұрын жолына ашылады
+
+<question>74. Мұрынның шырышты қабатының қабынуы кезінде маңдай бөлігінің ауруы байқалады. Анатомиялық тұрғыдан бұл құбылысты қалай түсіндіресіз?
+<variant>көзжас өзегі арқылы маңдай қуысымен байланысады
+<variant>маңдай қуысы төменгі мұрын жолына ашылады
+<variant>маңдай қуысы жоғарғы мұрын жолына ашылады
+<variant>Көзұя асты өзегі арқылы маңдай қуысымен байланысады
+<variant>ортаңғы мұрын жолы маңдай қуысына ашылады
+
+<question>75. Linea medioclavicularis бойынша оң жақ өкпенің төменгі шекарасы қай қабырға тұсына сәйкес келеді?
+<variant>Costa V
+<variant>Costa IX
+<variant>Costa VIII
+<variant>Costa VI
+<variant>Costa VII
+
+<question>76. Қолтық асты сызығы бойынша оң жақ өкпенің төменгі шекарасы қай қабырға тұсына сәйкес келеді?
+<variant>Costa V
+<variant>Costa IX
+<variant>Costa VII
+<variant>Costa VI
+<variant>Costa VIII
+
+<question>77. Париетальды плевраның (өкпеқап) қандай бөлімдері бар?
+<variant>Pleura costalis, diaphragmatica, mediastenalis
+<variant>Pleura costalis, diaphragmatica
+<variant>Diaphragmatica, mediastenalis
+<variant>Cavitas pleuralis, pleura costalis, diaphragmatica, mediastenalis
+<variant>Pleura costalis,mediastenalis
+
+<question>78. 10 жасқа дейін ер бала мен қыз баланың дауыс тембрі бірдей, неліктен?
+<variant>дауыс саңылауы бұл жаста жіңішке
+<variant>дауыс саңылауы бұл жаста жіңішке, байламдар ұзын
+<variant>дауыс қатпарлары бұл жаста ұзын
+<variant>дауыс қатпарлары бұл жаста қысқа
+<variant>дауыс саңылауы бұл жаста жіңішке, байламдар қысқа
