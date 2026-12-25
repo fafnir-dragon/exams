@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Answer view — Quiz &amp; Redemption</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<style>
+  :root {
+    --bg: #efefef; --card: #ffffff; --ink: #1a1a1a; --muted: #666666; --line: #b5b5b5; --line-strong: #1a1a1a;
+    --brand: #1a1a1a; --brand-ink: #ffffff;
+    --ok: #1b7a43; --ok-bg: #dff1e6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141414; --card: #1e1e1e; --ink: #ececec; --muted: #9a9a9a; --line: #4a4a4a; --line-strong: #ececec;
+      --brand: #ececec; --brand-ink: #141414;
+      --ok: #5fcf8a; --ok-bg: #16301f;
+    }
+  }
+  *, *::before, *::after { border-radius: 0 !important; box-shadow: none !important; }
+  html { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+  body { background: var(--bg); color: var(--ink); font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; min-height: 100vh; }
+  .app-bar { display: flex; align-items: center; justify-content: space-between; gap: .5rem; flex-wrap: wrap;
+    padding: .9rem 0; margin-bottom: 1.25rem; border-bottom: 2px solid var(--line-strong); }
+  .app-bar h1 { font-size: 1.1rem; font-weight: 700; margin: 0; }
+  .btn { font-weight: 600; border-width: 1px; }
+  .btn-brand { background: var(--brand); color: var(--brand-ink); border: 1px solid var(--brand); }
+  .btn-brand:hover, .btn-brand:focus { background: var(--brand); color: var(--brand-ink); opacity: .85; }
+  .btn-brand:disabled { opacity: .35; }
+  .btn-quiet { border: 1px solid var(--line-strong); color: var(--ink); background: transparent; }
+  .btn-quiet:hover, .btn-quiet:focus { background: var(--ink); color: var(--card); }
+  .btn-quiet:disabled { opacity: .35; }
+  .hidden { display: none !important; }
+  .panel { background: var(--card); border: 1px solid var(--line-strong); padding: 1.25rem; }
+  .form-label { font-weight: 600; font-size: .92rem; }
+  .form-control { background-color: var(--card); color: var(--ink); border: 1px solid var(--line-strong); }
+  .form-text, .muted { color: var(--muted); }
+  .alert { border: 1px solid var(--line-strong); background: var(--card); color: var(--ink); white-space: pre-wrap; border-left: 6px solid #b3261e; }
+  details.loadbox { border: 1px solid var(--line-strong); background: var(--card); margin-bottom: 1rem; }
+  details.loadbox > summary { padding: .6rem 1rem; font-weight: 600; cursor: pointer; }
+  details.loadbox .inner { padding: 0 1rem 1rem; }
+
+  .qmeta { color: var(--muted); font-size: .9rem; margin-bottom: .6rem; }
+  .question-text { font-size: 1.3rem; line-height: 1.45; font-weight: 600; margin-bottom: 1.1rem; white-space: pre-wrap; }
+  .figure-box { margin: 0 0 1.1rem; border: 1px solid var(--line-strong); background: var(--card); padding: .5rem; text-align: center; }
+  .figure-box img { max-width: 100%; max-height: 50vh; cursor: zoom-in; display: inline-block; }
+  .figure-box .missing { padding: 1.5rem 1rem; color: var(--muted); border: 1px dashed var(--line-strong); font-size: .92rem; }
+  #lightbox { position: fixed; inset: 0; z-index: 2000; background: rgba(0,0,0,.88); overflow: auto; cursor: zoom-out; padding: 1rem; text-align: center; }
+  #lightbox img { max-width: none; width: auto; max-height: none; background: #fff; }
+  #lightbox .hint { position: fixed; top: .6rem; right: .9rem; color: #fff; font-size: .85rem; }
+
+  .option { display: flex; gap: .85rem; align-items: flex-start; width: 100%; background: var(--card); border: 1px solid var(--line-strong);
+    padding: .7rem .85rem; margin-bottom: .5rem; font-size: 1.02rem; line-height: 1.4; }
+  .option .key { flex: 0 0 1.6rem; height: 1.6rem; border: 1px solid var(--line-strong); font-weight: 700; font-size: .85rem; display: grid; place-items: center; }
+  .option .txt { flex: 1 1 auto; }
+  .option .tag { flex: 0 0 auto; font-size: .8rem; font-weight: 700; color: var(--ok); }
+  .option.correct { background: var(--ok-bg); border: 2px solid var(--ok); padding: calc(.7rem - 1px) calc(.85rem - 1px); }
+  .option.correct .key { background: var(--ok); border-color: var(--ok); color: #fff; }
+
+  .legend { border: 1px solid var(--line-strong); margin-bottom: 1rem; }
+  .legend-row { display: flex; gap: .75rem; padding: .5rem .75rem; border-top: 1px solid var(--line); line-height: 1.35; }
+  .legend-row:first-child { border-top: 0; }
+  .legend-row b { flex: 0 0 1.6rem; height: 1.6rem; border: 1px solid var(--line-strong); display: grid; place-items: center; font-size: .85rem; }
+  .pair { border: 1px solid var(--line-strong); border-left: 6px solid var(--ok); padding: .6rem .75rem; margin-bottom: .5rem; background: var(--card); }
+  .pair .pair-text { display: flex; gap: .6rem; margin-bottom: .5rem; line-height: 1.35; }
+  .pair .ord { flex: 0 0 auto; font-weight: 700; color: var(--muted); }
+  .letters { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .letter { width: 2.6rem; height: 2.6rem; border: 1px solid var(--line-strong); display: grid; place-items: center; font-weight: 700; }
+  .letter.correct { background: var(--ok); border-color: var(--ok); color: #fff; }
+
+  body { padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px)); }
+  .navbar-fixed { position: fixed; left: 0; right: 0; bottom: 0; z-index: 1000; background: var(--card);
+    border-top: 2px solid var(--line-strong); padding-bottom: env(safe-area-inset-bottom, 0px); }
+  .navbar-fixed .inner { max-width: 1040px; margin: 0 auto; padding: .65rem 12px; display: flex; align-items: center; gap: .75rem; }
+  .navbar-fixed .btn { flex: 0 0 8.5rem; padding-top: .6rem; padding-bottom: .6rem; }
+  .navbar-fixed .pos { flex: 1 1 auto; text-align: center; color: var(--muted); font-variant-numeric: tabular-nums; }
+  @media (max-width: 420px) { .navbar-fixed .btn { flex-basis: 6.5rem; } }
+  .pager { display: grid; grid-template-columns: repeat(auto-fill, minmax(2.6rem, 1fr)); gap: .35rem; }
+  .pg { height: 2.4rem; border: 1px solid var(--line-strong); background: var(--card); color: var(--ink); font-weight: 600; font-size: .9rem; font-variant-numeric: tabular-nums; }
+  .pg:hover { background: var(--bg); }
+  .pg.current { background: var(--ink); color: var(--card); }
+  .pg.match { border-style: dashed; }
+  .pager-note { font-size: .8rem; color: var(--muted); margin-top: .6rem; }
+</style>
+</head>
+<body>
+<div class="container" style="max-width: 1040px;">
+  <header class="app-bar">
+    <h1>Answer view</h1>
+    <div class="d-flex gap-2">
+      <a class="btn btn-quiet btn-sm" href="index.html">Quiz</a>
+      <a class="btn btn-quiet btn-sm" href="results.html">Results</a>
+    </div>
+  </header>
+
+  <details class="loadbox" id="loadBox" open>
+    <summary id="loadSummary">Load questions</summary>
+    <div class="inner">
+      <div class="mt-2 mb-3">
+        <label class="form-label" for="fileInput">Questions file (.js)</label>
+        <input class="form-control" type="file" id="fileInput" accept=".js">
+        <div id="fileInfo" class="form-text">If <code>questions.js</code> sits next to this page it loads automatically; otherwise choose a file.</div>
+      </div>
+      <div>
+        <label class="form-label" for="imageInput">Images (optional)</label>
+        <input class="form-control" type="file" id="imageInput" accept="image/*" multiple>
+        <div id="imageInfo" class="form-text">Images load from an <code>images</code> folder next to this page, or select them here.</div>
+      </div>
+    </div>
+  </details>
+  <div id="errorBox" class="alert hidden" role="alert"></div>
+
+  <section id="viewer" class="hidden">
+    <div class="row g-3">
+      <main class="col-lg-8">
+        <div class="panel">
+          <div id="qmeta" class="qmeta"></div>
+          <div id="questionText" class="question-text"></div>
+          <div id="figure"></div>
+          <div id="options"></div>
+          <div id="matching"></div>
+        </div>
+      </main>
+      <aside class="col-lg-4">
+        <div class="panel">
+          <div id="pager" class="pager"></div>
+          <div id="pagerNote" class="pager-note"></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+</div>
+
+<div id="navbar" class="navbar-fixed hidden">
+  <div class="inner">
+    <button id="prevBtn" class="btn btn-quiet">&larr; Prev</button>
+    <span id="pos" class="pos"></span>
+    <button id="nextBtn" class="btn btn-brand">Next &rarr;</button>
+  </div>
+</div>
+
+<div id="lightbox" class="hidden" role="dialog" aria-label="Enlarged image"><span class="hint">Click or press Esc to close</span><img alt=""></div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<!-- Optional preloaded bank: if questions.js is missing, the file picker is used instead. -->
+<script src="./kzanat.js"></script>
+<script>
+(function ($) {
+  'use strict';
+
+  var IMG_EXT = ['png', 'jpg', 'jpeg', 'webp', 'gif', 'svg'];
+  var imageFiles = {};
+  var items = [];
+  var cur = 0;
+
+  function isStr(v) { return typeof v === 'string' && v.trim().length > 0; }
+  function showError(msg) { $('#errorBox').text(msg).removeClass('hidden'); }
+  function clearError() { $('#errorBox').addClass('hidden').text(''); }
+
+  function normalizeItem(q, i, problems) {
+    var label = 'Question #' + (i + 1) + (q && q.id ? ' (' + q.id + ')' : '') + ': ';
+    if (!q || typeof q !== 'object') { problems.push(label + 'not an object.'); return null; }
+    var topic = typeof q.topic === 'string' ? q.topic.trim() : '';
+    var id = q.id != null ? String(q.id) : 'q' + (i + 1);
+    var image = isStr(q.image) ? q.image.trim() : null;
+
+    // compact format: { q, opts, ans }
+    if (q.q !== undefined || q.opts !== undefined) {
+      if (!isStr(q.q)) { problems.push(label + 'missing "q" text.'); return null; }
+      if (!Array.isArray(q.opts) || q.opts.length === 0) { problems.push(label + '"opts" must be a non-empty array.'); return null; }
+      if (!Number.isInteger(q.ans) || q.ans < 0 || q.ans >= q.opts.length) {
+        problems.push(label + '"ans" must be an index between 0 and ' + (q.opts.length - 1) + '.'); return null;
+      }
+      return { kind: 'single', id: id, topic: topic, text: q.q, image: image,
+               options: q.opts.map(String), answer: q.ans };
+    }
+
+    // old format: { question, variants, answer }
+    if (q.question !== undefined || q.variants !== undefined) {
+      if (!isStr(q.question)) { problems.push(label + 'missing "question" text.'); return null; }
+      if (!Array.isArray(q.variants) || q.variants.length === 0) { problems.push(label + '"variants" must be a non-empty array.'); return null; }
+      if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= q.variants.length) {
+        problems.push(label + '"answer" must be an index between 0 and ' + (q.variants.length - 1) + '.'); return null;
+      }
+      return { kind: 'single', id: id, topic: topic, text: q.question, image: image,
+               options: q.variants.map(String), answer: q.answer };
+    }
+
+    // new format
+    var type = q.type || 'single';
+    if (!isStr(q.text)) { problems.push(label + 'missing "text".'); return null; }
+
+    if (type === 'single') {
+      if (!Array.isArray(q.options) || q.options.length === 0) { problems.push(label + '"options" must be a non-empty array.'); return null; }
+      var correctIdx = [];
+      for (var k = 0; k < q.options.length; k++) {
+        var o = q.options[k];
+        if (!o || typeof o.text !== 'string') { problems.push(label + 'option ' + (k + 1) + ' has no "text".'); return null; }
+        if (o.correct === true) correctIdx.push(k);
+      }
+      if (correctIdx.length !== 1) { problems.push(label + 'needs exactly one option with "correct": true (found ' + correctIdx.length + ').'); return null; }
+      return { kind: 'single', id: id, topic: topic, text: q.text, image: image,
+               options: q.options.map(function (o) { return o.text; }), answer: correctIdx[0] };
+    }
+
+    if (type === 'matching') {
+      if (!Array.isArray(q.left) || !q.left.length) { problems.push(label + '"left" must be a non-empty array.'); return null; }
+      if (!Array.isArray(q.right) || !q.right.length) { problems.push(label + '"right" must be a non-empty array.'); return null; }
+      var keys = {};
+      for (var r = 0; r < q.right.length; r++) {
+        var ri = q.right[r];
+        if (!ri || !isStr(ri.key) || typeof ri.text !== 'string') { problems.push(label + 'right item ' + (r + 1) + ' needs "key" and "text".'); return null; }
+        if (keys[ri.key]) { problems.push(label + 'duplicate right key "' + ri.key + '".'); return null; }
+        keys[ri.key] = true;
+      }
+      for (var l = 0; l < q.left.length; l++) {
+        var li = q.left[l];
+        if (!li || !isStr(li.key) || typeof li.text !== 'string') { problems.push(label + 'left item ' + (l + 1) + ' needs "key" and "text".'); return null; }
+        if (!keys[li.key]) { problems.push(label + 'left item ' + (l + 1) + ' points to unknown key "' + li.key + '".'); return null; }
+      }
+      return { kind: 'matching', id: id, topic: topic, text: q.text, image: image,
+               left: q.left.map(function (x) { return { text: x.text, key: x.key }; }),
+               right: q.right.map(function (x) { return { text: x.text, key: x.key }; }) };
+    }
+
+    problems.push(label + 'unknown type "' + type + '" (use "single" or "matching").');
+    return null;
+  }
+
+  function parseQuestions(text) {
+    var src = text.replace(/^\s*export\s+/gm, '');
+    var result;
+    try {
+      result = new Function(src + "\n;return (typeof QUESTIONS !== 'undefined') ? QUESTIONS : ((typeof questions !== 'undefined') ? questions : ((typeof rawQuestions !== 'undefined') ? rawQuestions : undefined));")();
+    } catch (e) {
+      throw new Error('The file could not be read: ' + e.message);
+    }
+    return normalizeAll(result);
+  }
+
+  function normalizeAll(result) {
+    if (result === undefined) throw new Error('No array found. The file must define "const questions = [ ... ]" (or "QUESTIONS" / "rawQuestions").');
+    if (!Array.isArray(result)) throw new Error('The questions value must be an array.');
+    if (result.length === 0) throw new Error('The questions array is empty.');
+
+    var problems = [], out = [];
+    result.forEach(function (q, i) {
+      var n = normalizeItem(q, i, problems);
+      if (n) out.push(n);
+    });
+    if (problems.length) {
+      var shown = problems.slice(0, 5).join('\n');
+      if (problems.length > 5) shown += '\n…and ' + (problems.length - 5) + ' more.';
+      throw new Error('Invalid questions:\n' + shown);
+    }
+    return out;
+  }
+
+
+  /* ----- figures ----- */
+  function buildFigure(id) {
+    var $fig = $('<figure class="figure-box"></figure>');
+    var cands = [];
+    var low = String(id).toLowerCase();
+    if (imageFiles[low]) cands.push(imageFiles[low]);
+    IMG_EXT.forEach(function (e) { cands.push('./images/' + encodeURIComponent(id) + '.' + e); });
+    var tried = 0;
+    var $img = $('<img>').attr('alt', 'Figure ' + id);
+    function tryNext() {
+      if (tried >= cands.length) {
+        $img.remove();
+        $fig.append($('<div class="missing"></div>').text('Image "' + id + '" was not found. Put it in the images folder as images/' + id + '.png (or .jpg), or select it in setup.'));
+        return;
+      }
+      $img.attr('src', cands[tried++]);
+    }
+    $img.on('error', tryNext);
+    $img.on('click', function () { openLightbox($img.attr('src')); });
+    $fig.append($img);
+    tryNext();
+    return $fig;
+  }
+
+  function openLightbox(src) { $('#lightbox img').attr('src', src); $('#lightbox').removeClass('hidden'); }
+  function closeLightbox() { $('#lightbox').addClass('hidden'); $('#lightbox img').removeAttr('src'); }
+  $('#lightbox').on('click', closeLightbox);
+
+
+  /* ---------- loading ---------- */
+  function setItems(arr, name) {
+    items = arr;
+    var matching = arr.filter(function (q) { return q.kind === 'matching'; }).length;
+    var withImg = arr.filter(function (q) { return q.image; }).length;
+    var parts = [arr.length + ' questions'];
+    if (matching) parts.push(matching + ' matching');
+    if (withImg) parts.push(withImg + ' with images');
+    $('#fileInfo').text(name + ' — ' + parts.join(', '));
+    $('#loadSummary').text('Loaded: ' + name + ' (' + arr.length + ' questions) — change file');
+    $('#loadBox').prop('open', false);
+    buildPager();
+    var n = parseInt((location.hash || '').replace('#', ''), 10);
+    show(isNaN(n) ? 0 : n - 1);
+    $('#viewer').removeClass('hidden');
+    $('#navbar').removeClass('hidden');
+  }
+
+  $('#fileInput').on('change', function () {
+    clearError();
+    var file = this.files && this.files[0];
+    if (!file) return;
+    var reader = new FileReader();
+    reader.onerror = function () { showError('The file could not be read.'); };
+    reader.onload = function () {
+      try { setItems(parseQuestions(String(reader.result)), file.name); }
+      catch (e) { $('#fileInfo').text(file.name); showError(e.message); }
+    };
+    reader.readAsText(file);
+  });
+
+  $('#imageInput').on('change', function () {
+    Object.keys(imageFiles).forEach(function (k) { URL.revokeObjectURL(imageFiles[k]); });
+    imageFiles = {};
+    var files = this.files || [];
+    for (var i = 0; i < files.length; i++) {
+      imageFiles[files[i].name.replace(/\.[^.]+$/, '').toLowerCase()] = URL.createObjectURL(files[i]);
+    }
+    var c = Object.keys(imageFiles).length;
+    $('#imageInfo').text(c ? c + ' image' + (c === 1 ? '' : 's') + ' loaded.' : 'No images selected. Images load from the images folder instead.');
+    if (items.length) show(cur);
+  });
+
+  /* ---------- pager ---------- */
+  function buildPager() {
+    var $p = $('#pager').empty();
+    items.forEach(function (q, i) {
+      $('<button type="button" class="pg"></button>').attr('data-i', i).attr('aria-label', 'Question ' + (i + 1))
+        .toggleClass('match', q.kind === 'matching').text(i + 1).appendTo($p);
+    });
+    var hasMatch = items.some(function (q) { return q.kind === 'matching'; });
+    $('#pagerNote').text(hasMatch ? 'Dashed numbers are matching questions.' : '');
+  }
+  $('#pager').on('click', '.pg', function () { show(parseInt($(this).attr('data-i'), 10)); });
+
+  /* ---------- rendering ---------- */
+  function letter(i) { return String.fromCharCode(65 + (i % 26)); }
+
+  function show(i) {
+    if (!items.length) return;
+    cur = Math.max(0, Math.min(items.length - 1, isNaN(i) ? 0 : i));
+    var q = items[cur];
+    var meta = [q.kind === 'matching' ? 'Matching' : 'Single choice'];
+    if (q.topic) meta.push(q.topic);
+    $('#qmeta').text(meta.join(' · '));
+    $('#questionText').text(q.text);
+    var $fig = $('#figure').empty();
+    if (q.image) $fig.append(buildFigure(q.image));
+
+    var $o = $('#options').empty(), $m = $('#matching').empty();
+    if (q.kind === 'single') {
+      q.options.forEach(function (t, k) {
+        var $row = $('<div class="option"></div>').toggleClass('correct', k === q.answer);
+        $('<span class="key"></span>').text(letter(k)).appendTo($row);
+        $('<span class="txt"></span>').text(t).appendTo($row);
+        if (k === q.answer) $('<span class="tag"></span>').text('✓ Correct').appendTo($row);
+        $o.append($row);
+      });
+    } else {
+      var $legend = $('<div class="legend"></div>');
+      q.right.forEach(function (r) {
+        var $row = $('<div class="legend-row"></div>');
+        $('<b></b>').text(String(r.key).toUpperCase()).appendTo($row);
+        $('<span></span>').text(r.text).appendTo($row);
+        $legend.append($row);
+      });
+      $m.append($legend);
+      q.left.forEach(function (l, k) {
+        var $pair = $('<div class="pair"></div>');
+        var $t = $('<div class="pair-text"></div>');
+        $('<span class="ord"></span>').text((k + 1) + '.').appendTo($t);
+        $('<span></span>').text(l.text).appendTo($t);
+        var $letters = $('<div class="letters"></div>');
+        q.right.forEach(function (r) {
+          $('<span class="letter"></span>').toggleClass('correct', r.key === l.key).text(String(r.key).toUpperCase()).appendTo($letters);
+        });
+        $pair.append($t, $letters);
+        $m.append($pair);
+      });
+    }
+
+    $('#prevBtn').prop('disabled', cur === 0);
+    $('#nextBtn').prop('disabled', cur === items.length - 1);
+    $('#pos').text((cur + 1) + ' / ' + items.length);
+    $('#pager .pg').removeClass('current').eq(cur).addClass('current').attr('aria-current', 'true');
+    $('#pager .pg').not('.current').removeAttr('aria-current');
+    try { history.replaceState(null, '', '#' + (cur + 1)); } catch (e) { location.hash = String(cur + 1); }
+    // keep the page where it is; only bring the question into view if its top has scrolled off
+    var top = $('#viewer main .panel')[0].getBoundingClientRect().top;
+    if (top < 0) window.scrollTo(0, window.pageYOffset + top - 8);
+  }
+
+  $('#prevBtn').on('click', function () { show(cur - 1); });
+  $('#nextBtn').on('click', function () { show(cur + 1); });
+  $(document).on('keydown', function (e) {
+    if (e.key === 'Escape') { closeLightbox(); return; }
+    if (!items.length || e.ctrlKey || e.metaKey || e.altKey) return;
+    var tag = (e.target && e.target.tagName) || '';
+    if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA') return;
+    if (e.key === 'ArrowLeft') { show(cur - 1); }
+    else if (e.key === 'ArrowRight') { show(cur + 1); }
+    else if (e.key === 'Home') { show(0); }
+    else if (e.key === 'End') { show(items.length - 1); }
+  });
+
+  /* ---------- preloaded bank (optional) ---------- */
+  (function initPreloaded() {
+    var raw;
+    try {
+      raw = (typeof QUESTIONS !== 'undefined') ? QUESTIONS : ((typeof questions !== 'undefined') ? questions : ((typeof rawQuestions !== 'undefined') ? rawQuestions : undefined));
+    } catch (e) { raw = undefined; }
+    if (raw === undefined) return;      // no questions.js next to the page: use the file picker
+    try { setItems(normalizeAll(raw), 'questions.js'); }
+    catch (e) { showError(e.message); }
+  })();
+})(jQuery);
+</script>
+</body>
+</html>
